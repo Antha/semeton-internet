@@ -57,7 +57,7 @@ class Outlet extends BaseController
     public function historyTrx()
     {
         $data['listpaymentlogs'] = $this->paymentLogModel->getByOutlet($this->session->get("id_outlet"));
-
+        
         return view('outletHistoryPage',$data);
     }
 }

@@ -5,7 +5,7 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
-$routes->get('/', 'Home::index');
+$routes->get('/', 'Outlet::index');
 $routes->get('o/(:segment)', 'Home::outlet/$1');
 $routes->get('h/(:segment)', 'Home::history/$1');
 $routes->post('api/payment/notification', 'Payment::notification');
