@@ -1,4 +1,4 @@
-<div class="container-fluid mt-5 pt-3 footer-wrapper">
+<div class="container-fluid mt-5 pt-3 footer-wrapper" style="padding-top: 290px !important; padding-bottom: 250px !important;">
     <footer>
         <div class="footer-top">
             <div class="footer-column">

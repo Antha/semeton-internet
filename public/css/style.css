@@ -442,13 +442,13 @@
 @keyframes spin { 100% { transform: rotate(360deg); } }
 
 .container-fluid{
-    padding-top: 220px !important;
+    padding-top: 40px !important;
 }
 
 footer {
-    background: linear-gradient(90deg, #021a72, #00145d);
-    color: #fff;
-    padding: 30px 60px;
+    background: linear-gradient(135deg, #e9eef5, #d6e1ee);
+    color: #6c6363;
+    padding: 50px 60px;
 }
 
 .footer-top {
@@ -461,6 +461,7 @@ footer {
 .footer-column {
     flex: 1;
     min-width: 200px;
+    color: #6c6363 !important;
 }
 
 .footer-column:not(:last-child) {
@@ -483,7 +484,7 @@ footer {
 }
 
 .footer-column ul li a {
-    color: #d9d9d9;
+    color: #6c6363;
     text-decoration: none;
     font-size: 15px;
 }
@@ -503,13 +504,13 @@ footer {
 
 .security p {
     font-size: 14px;
-    color: #d9d9d9;
+    color: #6c6363;
     margin-top: 5px;
 }
 
 .footer-bottom {
     margin-top: 40px;
     font-size: 13px;
-    color: #d9d9d9;
+    color: #6c6363;
     line-height: 1.8;
 }
